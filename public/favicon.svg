@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
   
-  <rect width="32" height="32" rx="6" fill="#1e293b" />
+  <rect width="300" height="300" fill="#202833" />
+
   
+  <polygon points="150,30 150,82 111,176 135,176 123,206 98,206 72,270 30,270 130,30" fill="#ffffff" />
+
   
-  <path d="M7,26 L12.5,6 H19.5 L25,26 H19.5 L18.4,21 H13 L12,26 Z" fill="#ffffff" />
+  <polygon points="150,30 170,30 198,97 177,125 150,82" fill="#D3F2F6" />
+  <polygon points="205,114 221,152 191,152" fill="#D3F2F6" />
+  <polygon points="227,166 270,270 228,270 202,206 161,206 186,176 219,176" fill="#D3F2F6" />
+
   
+  <polygon points="212,68 112,174 148,174 108,266 216,158 178,158" fill="#BA3205" />
+
   
-  <path d="M11,18.5 L20.5,10 L16.5,15.5 H21 L11.5,24 L14.5,17.5 Z" fill="#f97316" stroke="#ea580c" stroke-width="0.5" stroke-linejoin="miter" />
+  <polygon points="210,64 116,170 150,170 110,262 212,155 176,155" fill="#FF660D" />
+
   
-  
-  <polygon points="16,10 18,10 14,16 11,16" fill="#fbbf24" />
+  <polygon points="202,73 141,152 162,152 126,232 178,164 159,164" fill="#FFB703" />
 </svg>
