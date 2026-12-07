@@ -4,6 +4,7 @@ import { ClientRouter } from "astro:transitions";
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { resolveDefaultOgImagePath } from "@/utils/resolveDefaultOgImagePath";
 import { getAssetPath } from "@/utils/withBase";
+import GoogleAnalytics from "@/components/GoogleAnalytics.astro";
 import config from "@/config";
 import "@/styles/global.css";
 
@@ -92,6 +93,12 @@ const rssHref = getRelativeLocaleUrl(
           name="google-site-verification"
           content={site.googleVerification}
         />
+      )
+    }
+
+    {
+      import.meta.env.PROD && site.googleAnalyticsId && (
+        <GoogleAnalytics id={site.googleAnalyticsId} />
       )
     }
 
